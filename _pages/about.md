@@ -62,6 +62,10 @@ You can contact me at [ejaramillo@u.northwestern.edu](mailto:ejaramillo@u.northw
 <strong>Expanding College Access and the Opportunity Costs of Criminal Engagement</strong>  
 (with <a href="https://cienciassociales.uniandes.edu.co/ciencia-politica-estudios-globales/estudiantes-posgrado/ervyn-norza-cespedes/" target="_blank" rel="noopener">Ervyn Norza</a>)
 
+<strong>P&eacute;-de-Meia Licenciaturas: Impact Evaluation of a Teacher Scholarship in Brazil</strong>  
+(with <a href="https://sites.google.com/view/gregoryelacqua/home?authuser=0" target="_blank" rel="noopener">Gregory Elacqua</a>, Duana Blach, and Pedro Roveri Scatimburgo) <a href="https://oglobo.globo.com/brasil/antonio-gois/coluna/2026/11/estudo-inedito-do-bid-mostra-impacto-positivo-do-programa-pe-de-meia-licenciaturas.ghtml" target="_blank" rel="noopener" style="color:#0072B2; text-decoration:underline;">[In the media]</a>
+<br><span style="color:gray; font-style:italic;">[IDB WP, forthcoming]</span>
+
 ---
 
 ## Teaching
